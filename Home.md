@@ -2,6 +2,8 @@ Welcome to the fullstack wiki for the **StackInferno** project
 
 StackInferno Design Documents
 
+[Stack Inferno Live](https://stack-inferno.herokuapp.com/)
+
 - [MVP LIST](https://github.com/parisDreyer/fullstack/blob/master/mvp-list.md) 
  
 - [SAMPLE STATE](https://github.com/parisDreyer/fullstack/blob/master/sample-state.md)  
