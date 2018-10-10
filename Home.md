@@ -4,14 +4,14 @@ StackInferno Design Documents
 
 [Stack Inferno Live](https://stack-inferno.herokuapp.com/)
 
-- [MVP LIST](https://github.com/parisDreyer/fullstack/blob/master/mvp-list.md) 
+- [MVP LIST](https://github.com/parisDreyer/fullstack/wiki/MVP-LIST) 
  
-- [SAMPLE STATE](https://github.com/parisDreyer/fullstack/blob/master/sample-state.md)  
+- [SAMPLE STATE](https://github.com/parisDreyer/fullstack/wiki/Sample-State)  
 
-- [SCHEMA](https://github.com/parisDreyer/fullstack/blob/master/schema.md)  
+- [SCHEMA](https://github.com/parisDreyer/fullstack/wiki/Schema)  
 
-- [FRONTEND ROUTES](https://github.com/parisDreyer/fullstack/blob/master/frontend-routes.md)  
+- [FRONTEND ROUTES](https://github.com/parisDreyer/fullstack/wiki/Frontend-Routes)  
 
-- [BACKEND ROUTES](https://github.com/parisDreyer/fullstack/blob/master/backend-routes.md)  
+- [BACKEND ROUTES](https://github.com/parisDreyer/fullstack/wiki/Backend-Routes)  
 
 
