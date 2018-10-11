@@ -80,6 +80,6 @@
 		commentErrors: [],
 		answerErrors: ["cannot answer own question. Please post as comment instead"]
 	},
-	session: { user_id: 34 }
+	session: { userId: 34 }
 }
 ```
