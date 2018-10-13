@@ -2,7 +2,7 @@ Welcome to the fullstack wiki for the **StackInferno** project
 
 StackInferno Design Documents
 
-[Stack Inferno Live](https://stack-inferno.herokuapp.com/)
+[Stack Inferno Live](https://stack-infierno.herokuapp.com/)
 
 - [MVP LIST](https://github.com/parisDreyer/fullstack/wiki/MVP-LIST) 
  
